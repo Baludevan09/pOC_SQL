@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_01</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>053ecf4b-68a7-4fbe-8f0e-201cc47d3edf</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>62244013-7f5e-46f4-9b9f-5e57f99818ab</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'OrangeHRM'</defaultValue>
+      <description></description>
+      <id>62244013-7f5e-46f4-9b9f-5e57f99818ab</id>
+      <masked>false</masked>
+      <name>OrangeHrmTitle</name>
+   </variable>
+</TestCaseEntity>

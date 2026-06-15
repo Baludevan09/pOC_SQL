@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>UpdateEmployeeTest</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7d989216-30b3-4c1c-ace2-941830abee8c</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>788db8f3-5a58-45b7-8eec-b1516d22a1fc</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>51eb231a-f4fc-49fd-b52e-1ee7e78b9a5e</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1f93b330-eb9f-4549-88b5-06b624a3aee6</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Balu J'</defaultValue>
+      <description></description>
+      <id>788db8f3-5a58-45b7-8eec-b1516d22a1fc</id>
+      <masked>false</masked>
+      <name>New_name</name>
+   </variable>
+   <variable>
+      <defaultValue>'Adrienne Rau'</defaultValue>
+      <description></description>
+      <id>51eb231a-f4fc-49fd-b52e-1ee7e78b9a5e</id>
+      <masked>false</masked>
+      <name>Old_name</name>
+   </variable>
+   <variable>
+      <defaultValue>'asfjhn\r\n'</defaultValue>
+      <description></description>
+      <id>1f93b330-eb9f-4549-88b5-06b624a3aee6</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+</TestCaseEntity>
